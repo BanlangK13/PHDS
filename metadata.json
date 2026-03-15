@@ -1,0 +1,5 @@
+{
+  "name": "PHDS - Personalized Health Development System",
+  "description": "ระบบพัฒนาสุขภาพร่างกายเฉพาะบุคคลที่ช่วยวิเคราะห์ข้อมูลสุขภาพและให้คำแนะนำการออกกำลังกายที่เหมาะสม",
+  "requestFramePermissions": []
+}
